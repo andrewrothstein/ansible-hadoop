@@ -24,6 +24,11 @@
         dest: '{{ hadoop_tmp_archive }}'
         checksum: '{{ hadoop_checksum }}'
         mode: '644'
+        timeout: 120
+      register: hadoop_download
+      until: hadoop_download is succeeded
+      retries: 5
+      delay: 15
     - name: Unarchiving {{ hadoop_tmp_archive }} to {{ hadoop_parent_dir }}
       become: true
       become_user: root
