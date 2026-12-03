@@ -1,6 +1,6 @@
 ---
 hadoop_version: 3.5.0
-hadoop_mirror: http://mirror.reverse.net/pub/apache/hadoop/common
+hadoop_mirror: https://dlcdn.apache.org/hadoop/common
 hadoop_parent_dir: /usr/local
 hadoop_checksums:
   '2.7.4': sha256:8f791bfcfa5bb7c7ccd09910d490c02910dda93b19936ec2aedb8930bc5be111
